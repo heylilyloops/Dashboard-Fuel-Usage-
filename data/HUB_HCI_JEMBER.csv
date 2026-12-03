@@ -632,30 +632,36 @@ LC,OWNER,Delivery Date,Fuel's Type,Qty Fuel,Jalur,BBM IDR
 261118S310,HCI,18-Nov-2026,,,Lumajang,
 261118S309,HCI,18-Nov-2026,,,Jember Barat,
 261119S264,HCI,19-Nov-2026,,,Bondowoso,"Rp400,000.00"
-261119S263,HCI,19-Nov-2026,,,Jember Barat,
-261120S305,HCI,11/20/2026,,,Lumajang,
-261120S308,HCI,20-Nov-2026,,,Jember Selatan,
-,,,,,,
-261121S290,HCI,21-Nov-2026,,,Jember Selatan,
-261122S166,HCI,22-Nov-2026,,,Jember Utara,
-261122S167,HCI,22-Nov-2026,,,Jember Barat,
-261123S330,HCI,23-Nov-2026,,,Jember Utara,
-261123S331,HCI,23-Nov-2026,,,Jember Barat,
-261124S202,HCI,24-Nov-2026,,,Bondowoso,
-261124S204,HCI,24-Nov-2026,,,Bondowoso,
-261125S310,HCI,25-Nov-2026,,,Lumajang,
-261125S311,HCI,25-Nov-2026,,,Jember Barat,
-261126S299,HCI,11/26/2026,,,Jember Selatan,
-261126S300,HCI,26-Nov-2026,,,Bondowoso,
-261127S291,HCI,27-Nov-2026,,,Lumajang,
-261127S292,HCI,27-Nov-2026,,,Jember Utara,
-261128S270,HCI,28-Nov-2026,,,Bondowoso,
-261128S293,HCI,28-Nov-2026,,,Jember Barat,
-261129S236,HCI,29-Nov-2026,,,Jember Timur,
-261129S237,HCI,29-Nov-2026,,,Jember Barat,
-261130S215,HCI,30-Nov-2026,,,Lumajang,
-261130S043,HCI,30-Nov-2026,,,Jember Selatan,
-261201S275,HCI,1-Dec-2026,,,Jember Timur,
-261201S004,HCI,1-Dec-2026,,,Bondowoso,
-261202S261,HCI,2-Dec-2026,,,Lumajang,
-261202S262,HCI,2-Dec-2026,,,Jember Barat,
+261119S263,HCI,19-Nov-2026,,,Jember Barat,0
+261120S305,HCI,11/20/2026,,,Lumajang,0
+261120S308,HCI,20-Nov-2026,,,Jember Selatan,0
+,,,,,,0
+261121S290,HCI,21-Nov-2026,,,Jember Selatan,0
+261122S166,HCI,22-Nov-2026,,,Jember Utara,0
+261122S167,HCI,22-Nov-2026,,,Jember Barat,0
+261123S330,HCI,23-Nov-2026,,,Jember Utara,0
+261123S331,HCI,23-Nov-2026,,,Jember Barat,0
+261124S202,HCI,24-Nov-2026,,,Bondowoso,0
+261124S204,HCI,24-Nov-2026,,,Bondowoso,0
+261125S310,HCI,25-Nov-2026,,,Lumajang,0
+261125S311,HCI,25-Nov-2026,,,Jember Barat,0
+261126S299,HCI,11/26/2026,,,Jember Selatan,0
+261126S300,HCI,26-Nov-2026,,,Bondowoso,0
+261127S291,HCI,27-Nov-2026,,,Lumajang,0
+261127S292,HCI,27-Nov-2026,,,Jember Utara,0
+261128S270,HCI,28-Nov-2026,,,Bondowoso,0
+261128S293,HCI,28-Nov-2026,,,Jember Barat,0
+261129S236,HCI,29-Nov-2026,,,Jember Timur,0
+261129S237,HCI,29-Nov-2026,,,Jember Barat,0
+261130S215,HCI,30-Nov-2026,,,Lumajang,"Rp400,000.00"
+261130S043,HCI,30-Nov-2026,,,Jember Selatan,0
+261201S275,HCI,1-Dec-2026,,,Jember Timur,0
+261201S004,HCI,1-Dec-2026,,,Bondowoso,0
+261202S261,HCI,2-Dec-2026,,,Lumajang,0
+261202S262,HCI,2-Dec-2026,,,Jember Barat,0
+261203S256,HCI,3-Dec-2026,,,Bondowoso,0
+261203S255,HCI,3-Dec-2026,,,Jember Selatan,"Rp386,000.00"
+,,,,,,0
+,,,,,,0
+,,,,,,0
+,,,,,,0
