@@ -659,9 +659,9 @@ LC,OWNER,Delivery Date,Fuel's Type,Qty Fuel,Jalur,BBM IDR
 261201S004,HCI,1-Dec-2026,,,Bondowoso,0
 261202S261,HCI,2-Dec-2026,,,Lumajang,0
 261202S262,HCI,2-Dec-2026,,,Jember Barat,0
-261203S256,HCI,3-Dec-2026,,,Bondowoso,0
-261203S255,HCI,3-Dec-2026,,,Jember Selatan,"Rp386,000.00"
-,,,,,,0
-,,,,,,0
+261203S255,HCI,3-Dec-2026,,,Jember Selatan,0
+261203S256,HCI,3-Dec-2026,,,Bondowoso,"Rp386,000.00"
+261204S239,HCI,4-Dec-2026,,,Jember Timur,0
+261204S238,HCI,4-Dec-2026,,,Lumajang,0
 ,,,,,,0
 ,,,,,,0
