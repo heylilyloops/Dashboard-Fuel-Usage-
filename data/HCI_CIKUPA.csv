@@ -22570,108 +22570,92 @@ LC,OWNER,Delivery Date,Fuel's Type,Qty Fuel,Jalur,BBM IDR
 261215X070,HCI,12/15/2026,Pertalite,11.71,Tangerang,117100
 261215X072,HCI,12/15/2026,Pertalite,10.96,Jakarta Pusat,109600
 261215X087,HCI,12/15/2026,Pertalite,15.1,Bekasi,151000
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
+261216C084,HCI,12/16/2026,Solar,14.75,Tangerang,100300
+261216C080,HCI,12/16/2026,Solar,15.16,Tangerang,103000
+261216O011,HCI,12/16/2026,,,Bekasi,
+261216X042,HCI,12/16/2026,Solar,9.9,Tangerang,67320
+261216C217,HCI,,Solar,215192,Tangerang,0
+261216X088,HCI,12/16/2026,Solar,10.8,Jakarta Selatan,73440
+261216C239,HCI,12/16/2026,Solar,9.73,Tangerang,66164
+261216C224,HCI,12/16/2026,Solar,11.67,Tangerang,79356
+261216O010,HCI,12/16/2026,,,Bekasi,
+261216O016,HCI,12/16/2026,,,Serang,0
+261216O012,HCI,12/16/2026,,,Bekasi,
+261216X080,HCI,12/16/2026,Solar,20.06,Serang,136408
+261216C069,HCI,12/16/2026,Solar,26.26,Jakarta Timur,178568
+261216C074,HCI,12/16/2026,Solar,18.38,Jakarta Barat,124984
+261216C073,HCI,12/16/2026,Solar,13.45,Jakarta Selatan,91460
+261216C083,HCI,12/16/2026,Solar,19.76,Tangerang,134368
+261216C330,HCI,12/16/2026,Solar,16.42,Tangerang,111656
+261216X037,HCI,12/16/2026,,,Serang,
+261216O005,HCI,12/16/2026,Solar,41.81,Bekasi,284308
+261216O014,HCI,12/16/2026,Solar,9.07,Serang,61676
+261216C021,HCI,12/16/2026,Pertalite,15.04,Jakarta Pusat,150400
+261216X078,HCI,12/16/2026,Solar,12.92,Serang,87856
+261216H041,HCI,12/16/2026,Solar,21.65,Jakarta Utara,147220
+261216C311,HCI,12/16/2026,Solar,15.87,Jakarta Barat,107916
+261216C082,HCI,12/16/2026,Solar,12.74,Tangerang,86632
+261216X094,HCI,12/16/2026,,,Tangerang,
+261216D188,HCI,12/16/2026,Solar,17.92,Tangerang,121856
+261216H019,HCI,12/16/2026,Solar,23.92,Bogor,162656
+261216C258,HCI,12/16/2026,Solar,7.49,Tangerang,50932
+261216X036,HCI,12/16/2026,Solar,8.82,Serang,59976
+261216C310,HCI,12/16/2026,Solar,14.03,Tangerang,95404
+261216C329,HCI,12/16/2026,Solar,17,Jakarta Timur,115600
+261216C319,HCI,12/16/2026,Solar,19.78,Tangerang,134504
+261216C070,HCI,12/16/2026,Solar,20.39,Jakarta Selatan,138652
+261216C260,HCI,12/16/2026,Solar,16.46,Tangerang,111928
+261216C243,HCI,12/16/2026,Solar,17.53,Tangerang,119204
+261216X082,HCI,12/16/2026,,,Tangerang,0
+261216C275,HCI,12/16/2026,Solar,15.9,Jakarta Pusat,108120
+261216C220,HCI,12/16/2026,Solar,9.34,Tangerang,63512
+261216C236,HCI,12/16/2026,Solar,12.14,Tangerang,82552
+261216C081,HCI,12/16/2026,Solar,15.74,Tangerang,107032
+261216C085,HCI,12/16/2026,Solar,12.31,Tangerang,83708
+261216C079,HCI,12/16/2026,Solar,18.22,Tangerang,123896
+261216O013,HCI,12/16/2026,Solar,53.64,Bekasi,364752
+261216C318,HCI,12/16/2026,Solar,18.12,Tangerang,123216
+261216C315,HCI,12/16/2026,Solar,32.16,Bogor,218688
+261216C076,HCI,12/16/2026,Solar,22.54,Jakarta Barat,153272
+261216C316,HCI,12/16/2026,Solar,19.71,Jakarta Selatan,134028
+261216C269,HCI,12/16/2026,Solar,8.22,Tangerang,55896
+261216C218,HCI,12/16/2026,Solar,17.82,Tangerang,121176
+261216C312,HCI,12/16/2026,Solar,17.63,Jakarta Timur,119884
+261216C262,HCI,12/16/2026,Solar,15.25,Tangerang,103700
+261216C065,HCI,12/16/2026,Solar,23.53,Bogor,160004
+261216C213,HCI,12/16/2026,Solar,13.34,Tangerang,90712
+261216H040,HCI,12/16/2026,Solar,19.03,Bogor,129404
+261216C256,HCI,12/16/2026,Solar,13.56,Tangerang,92208
+261216C299,HCI,12/16/2026,Solar,11.51,Tangerang,78268
+261216C308,HCI,12/16/2026,Solar,17.2,Bogor,116960
+261216C307,HCI,12/16/2026,Solar,13.91,Tangerang,94588
+261216C166,HCI,12/16/2026,Solar,22.68,Jakarta Timur,154224
+261216C087,HCI,12/16/2026,Solar,28.39,Serang,193052
+261216C223,HCI,12/16/2026,Solar,22.06,Tangerang,150000
+261216C244,HCI,12/16/2026,Solar,8.89,Tangerang,60452
+261216H020,HCI,12/16/2026,Solar,25.17,Jakarta Utara,171156
+261216C287,HCI,12/16/2026,Pertalite,18.35,Serang,183500
+261216C246,HCI,12/16/2026,Solar,11.78,Tangerang,80104
+261216C068,HCI,12/16/2026,Solar,17.62,Jakarta Timur,119816
+261216C072,HCI,12/16/2026,Solar,25.29,Jakarta Selatan,171972
+261216C067,HCI,12/16/2026,Solar,21.2,Bogor,144160
+261216C077,HCI,12/16/2026,Solar,19.89,Jakarta Barat,135252
+261216C257,HCI,12/16/2026,Solar,14.14,Serang,96152
+261216C314,HCI,12/16/2026,Solar,7.52,Tangerang,51136
+261216C221,HCI,12/16/2026,Solar,26,Bogor,176500
+261216C088,HCI,12/16/2026,Solar,23.37,Pandeglang,158916
+261216X043,HCI,12/16/2026,Solar,4.83,Tangerang,32844
+261216C263,HCI,12/16/2026,Solar,17.85,Jakarta Selatan,121380
+261216X038,HCI,12/16/2026,Pertalite,10.73,Jakarta Barat,107300
+261216X039,HCI,12/16/2026,Pertalite,6.5,Serang,65000
+261216X089,HCI,12/16/2026,,,Tangerang,
+261216C234,HCI,12/16/2026,Solar,21.11,Tangerang,143548
+261216C259,HCI,12/16/2026,Solar,22.28,Tangerang,151504
+261216O015,HCI,12/16/2026,Solar,14.94,Serang,101606
+261216H018,HCI,12/16/2026,Solar,37.56,Bogor,255408
+261216C141,HCI,12/16/2026,Solar,18.17,Cilegon,123556
+261216C086,HCI,12/16/2026,Solar,16.26,Tangerang,110568
+261216C317,HCI,12/16/2026,Solar,20.46,Cilegon,139128
 ,,,,,#N/A,
 ,,,,,#N/A,
 ,,,,,#N/A,
