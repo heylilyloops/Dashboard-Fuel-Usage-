@@ -234,9 +234,9 @@ LC,OWNER,Delivery Date,Fuel's Type,Qty Fuel,Jalur,BBM IDR
 ,,16 December 2026,,0,,Rp 0
 ,,17 December 2026,,0,,Rp 0
 ,,18 December 2026,,0,,Rp 0
-,,19 December 2026,,,,
-,,20 December 2026,,,,
-,,21 December 2026,,,,
+,,19 December 2026,,0,,Rp 0
+,,20 December 2026,Pertalite,30,,"Rp 300,000"
+,,21 December 2026,,0,,Rp 0
 ,,22 December 2026,,,,
 ,,23 December 2026,,,,
 ,,24 December 2026,,,,
