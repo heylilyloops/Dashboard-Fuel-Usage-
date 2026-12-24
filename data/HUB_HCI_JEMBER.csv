@@ -687,15 +687,25 @@ LC,OWNER,Delivery Date,Fuel's Type,Qty Fuel,Jalur,BBM IDR
 261215S195,HCI,15-Dec-2026,,,Jember Selatan,0
 261216S004,HCI,16-Dec-2026,,,Lumajang,0
 261216S230,HCI,16-Dec-2026,,,Lumajang,0
-261217S205,HCI,17-Dec-2026,,,Lumajang,
-261217S206,HCI,17-Dec-2026,,,Lumajang,
-261218S216,HCI,18-Dec-2026,,,Lumajang,
-261218S217,HCI,18-Dec-2026,,,Lumajang,
-261219S167,HCI,12/19/2026,,,Bondowoso,
-261219S168,HCI,12/19/2026,,,Lumajang,
-261220S219,HCI,20-Dec-2026,,,Bondowoso,
-261220S174,HCI,20-Dec-2026,,,Jember Selatan,
-261221S225,HCI,21-Dec-2026,,,Jember Selatan,
-261221S226,HCI,21-Dec-2026,,,Lumajang,
-261222S172,HCI,22-Dec-2026,,,Jember Selatan,
-261222S173,HCI,22-Dec-2026,,,Jember Utara,
+261217S205,HCI,17-Dec-2026,,,Lumajang,0
+261217S206,HCI,17-Dec-2026,,,Lumajang,0
+261218S216,HCI,18-Dec-2026,,,Lumajang,0
+261218S217,HCI,18-Dec-2026,,,Lumajang,0
+261219S167,HCI,12/19/2026,,,Bondowoso,0
+261219S168,HCI,12/19/2026,,,Lumajang,0
+261220S219,HCI,20-Dec-2026,,,Bondowoso,0
+261220S174,HCI,20-Dec-2026,,,Jember Selatan,0
+261221S225,HCI,21-Dec-2026,,,Jember Selatan,0
+261221S226,HCI,21-Dec-2026,,,Lumajang,0
+261222S172,HCI,22-Dec-2026,,,Jember Selatan,0
+261222S173,HCI,22-Dec-2026,,,Jember Utara,0
+261223S188,HCI,23-Dec-2026,,,Lumajang,0
+261223S198,HCI,23-Dec-2026,,,Jember Barat,0
+261224S195,HCI,24-Dec-2026,,,Jember Utara,0
+261224S193,HCI,24-Dec-2026,,,Bondowoso,0
+,,,,,,0
+,,,,,,0
+,,,,,,0
+,,,,,,0
+,,,,,,0
+,,,,,,0
