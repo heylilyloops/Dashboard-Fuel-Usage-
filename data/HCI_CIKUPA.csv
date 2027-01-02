@@ -23213,7 +23213,7 @@ LC,OWNER,Delivery Date,Fuel's Type,Qty Fuel,Jalur,BBM IDR
 261223C338,HCI,12/23/2026,Solar,18.41,Tangerang,125188
 261223C334,HCI,12/23/2026,Solar,26.1,Jakarta Barat,177480
 261223C327,HCI,12/23/2026,Solar,27.55,Pandeglang,187340
-261223C292,HCI,12/30/2026,Solar,358228,Bogor,12000
+261223C292,HCI,12/23/2026,Solar,358228,Bogor,12000
 261223C192,HCI,12/23/2026,Solar,22.09,Jakarta Selatan,150212
 261223C308,HCI,12/23/2026,Solar,31.27,Jakarta Selatan,212636
 261223C320,HCI,12/23/2026,Solar,14.17,Tangerang,96356
@@ -23301,7 +23301,7 @@ LC,OWNER,Delivery Date,Fuel's Type,Qty Fuel,Jalur,BBM IDR
 261224C288,HCI,12/24/2026,Pertalite,23.62,Tangerang,160616
 261224C099,HCI,12/24/2026,Solar,20.89,Jakarta Selatan,142052
 261224C301,HCI,12/24/2026,Solar,19.75,Cilegon,134300
-261224C242,HCI,12/30/2026,Solar,275468,Tangerang,14000
+261224C242,HCI,12/24/2026,Solar,275468,Tangerang,14000
 261224C236,HCI,12/24/2026,Solar,19.47,Jakarta Selatan,132396
 261224C300,HCI,12/24/2026,Solar,17.77,Tangerang,120836
 261224C305,HCI,12/24/2026,Solar,24.04,Bogor,163472
@@ -23484,7 +23484,7 @@ LC,OWNER,Delivery Date,Fuel's Type,Qty Fuel,Jalur,BBM IDR
 261226H013,HCI,12/26/2026,Solar,21.03,Jakarta Utara,143004
 261226C273,HCI,12/26/2026,Solar,20.39,Tangerang,138652
 261226C272,HCI,12/26/2026,Solar,18.44,Tangerang,125392
-261227C307,HCI,12/30/2026,Pertalite,247200,Bogor,0
+261227C307,HCI,12/27/2026,Pertalite,247200,Bogor,0
 261227C074,HCI,12/27/2026,Solar,22.35,Cilegon,151980
 261227O011,HCI,12/27/2026,Solar,30.62,Serang,208216
 261227X035,HCI,12/27/2026,Solar,57.72,Bekasi,392496
@@ -23513,7 +23513,7 @@ LC,OWNER,Delivery Date,Fuel's Type,Qty Fuel,Jalur,BBM IDR
 261227C073,HCI,12/27/2026,Solar,20.66,Bogor,140488
 261227C058,HCI,12/27/2026,Solar,13.59,Jakarta Barat,92412
 261227C053,HCI,12/27/2026,Solar,16.51,Jakarta Pusat,112268
-261227C083,HCI,12/30/2026,Solar,331080,Serang,0
+261227C083,HCI,12/27/2026,Solar,331080,Serang,0
 261227C258,HCI,12/27/2026,Solar,20.22,Jakarta Barat,137496
 261227C059,HCI,12/27/2026,Solar,12.54,Jakarta Barat,85272
 261227C264,HCI,12/27/2026,Solar,21.02,Jakarta Barat,142936
@@ -23606,7 +23606,7 @@ LC,OWNER,Delivery Date,Fuel's Type,Qty Fuel,Jalur,BBM IDR
 261228C367,HCI,12/28/2026,Solar,19.07,Tangerang,129656
 261228C143,HCI,12/28/2026,Solar,24.3,Cilegon,165240
 261228C142,HCI,12/28/2026,Solar,20.03,Serang,136204
-261228C316,HCI,12/30/2026,Solar,161376,Tangerang,10000
+261228C316,HCI,12/28/2026,Solar,161376,Tangerang,10000
 261228H044,HCI,12/28/2026,Solar,17.35,Bogor,117980
 261228C141,HCI,12/28/2026,Solar,29.64,Serang,201552
 261228C103,HCI,12/28/2026,Solar,13.82,Tangerang,93976
@@ -23708,7 +23708,7 @@ LC,OWNER,Delivery Date,Fuel's Type,Qty Fuel,Jalur,BBM IDR
 261229C278,HCI,12/29/2026,Pertalite,14.17,Bogor,141700
 261229C348,HCI,12/29/2026,Solar,19.13,Tangerang,130084
 261229C291,HCI,12/29/2026,Solar,20.94,Tangerang,142392
-261229C105,HCI,12/30/2026,Solar,160112,Tangerang,15000
+261229C105,HCI,12/29/2026,Solar,160112,Tangerang,15000
 261229C300,HCI,12/29/2026,Solar,24.02,Jakarta Barat,163336
 261229C296,HCI,12/29/2026,Solar,21.79,Jakarta Selatan,148172
 261229X032,HCI,12/29/2026,Solar,6.26,Tangerang,42568
@@ -23796,7 +23796,7 @@ LC,OWNER,Delivery Date,Fuel's Type,Qty Fuel,Jalur,BBM IDR
 261230C035,HCI,12/30/2026,Solar,17.41,Tangerang,118388
 261230C268,HCI,12/30/2026,Solar,27.62,Jakarta Timur,187816
 261230C325,HCI,12/30/2026,Solar,16.99,Tangerang,115532
-261230C041,HCI,,Solar,73640,Tangerang,7000
+261230C041,HCI,12/30/2026,Solar,73640,Tangerang,7000
 261230C273,HCI,12/30/2026,Solar,19.96,Jakarta Selatan,135728
 261230C272,HCI,12/30/2026,Solar,20.23,Bogor,137564
 261230C269,HCI,12/30/2026,Solar,17.26,Tangerang,117368
@@ -23815,155 +23815,153 @@ LC,OWNER,Delivery Date,Fuel's Type,Qty Fuel,Jalur,BBM IDR
 261230C117,HCI,12/30/2026,Solar,12.39,Tangerang,84252
 261230X041,HCI,12/30/2026,Solar,12.48,Tangerang,84864
 261230C271,HCI,12/30/2026,Solar,19.62,Jakarta Barat,133416
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
-,,,,,#N/A,
+261231C041,HCI,12/31/2026,,,Bogor,
+261231C042,HCI,12/31/2026,,,Jakarta Timur,
+261231C043,HCI,12/31/2026,,,Jakarta Selatan,
+261231C044,HCI,12/31/2026,,,Jakarta Selatan,
+261231C045,HCI,12/31/2026,,,Jakarta Selatan,
+261231C046,HCI,12/31/2026,,,Jakarta Barat,
+261231C047,HCI,12/31/2026,,,Jakarta Barat,
+261231C048,HCI,12/31/2026,,,Tangerang,
+261231C049,HCI,12/31/2026,,,Tangerang,
+261231C050,HCI,12/31/2026,,,Tangerang,
+261231C051,HCI,12/31/2026,,,Tangerang,
+261231C052,HCI,12/31/2026,,,Tangerang,
+261231C053,HCI,12/31/2026,,,Tangerang,
+261231C054,HCI,12/31/2026,,,Tangerang,
+261231C055,HCI,12/31/2026,,,Bogor,
+261231C056,HCI,12/31/2026,,,Pandeglang,
+261231C057,HCI,12/31/2026,,,Cilegon,
+261231C058,HCI,12/31/2026,,,Tangerang,
+261231C059,HCI,12/31/2026,,,Tangerang,
+261231C061,HCI,12/31/2026,,,Tangerang,
+261231C062,HCI,12/31/2026,,,Jakarta Barat,
+261231C174,HCI,12/31/2026,,,Tangerang,
+261231C180,HCI,12/31/2026,,,Jakarta Pusat,
+261231C181,HCI,12/31/2026,,,Jakarta Selatan,
+261231C188,HCI,12/31/2026,,,Tangerang,
+261231C198,HCI,12/31/2026,,,Bogor,
+261231C200,HCI,12/31/2026,,,Tangerang,
+261231C201,HCI,12/31/2026,,,Tangerang,
+261231C211,HCI,12/31/2026,,,Tangerang,
+261231C212,HCI,12/31/2026,,,Tangerang,
+261231C214,HCI,12/31/2026,,,Tangerang,
+261231C215,HCI,12/31/2026,,,Tangerang,
+261231C216,HCI,12/31/2026,,,Cilegon,
+261231C217,HCI,12/31/2026,,,Tangerang,
+261231C218,HCI,12/31/2026,,,Tangerang,
+261231C219,HCI,12/31/2026,,,Bogor,
+261231C220,HCI,12/31/2026,,,Jakarta Barat,
+261231C221,HCI,12/31/2026,,,Tangerang,
+261231C222,HCI,12/31/2026,,,Jakarta Selatan,
+261231C223,HCI,12/31/2026,,,Jakarta Barat,
+261231C224,HCI,12/31/2026,,,Jakarta Pusat,
+261231C225,HCI,12/31/2026,,,Jakarta Selatan,
+261231C226,HCI,12/31/2026,,,Jakarta Timur,
+261231C228,HCI,12/31/2026,,,Jakarta Selatan,
+261231C229,HCI,12/31/2026,,,Jakarta Utara,
+261231C230,HCI,12/31/2026,,,Tangerang,
+261231C231,HCI,12/31/2026,,,Tangerang,
+261231C231,HCI,12/31/2026,,,Tangerang,
+261231C232,HCI,12/31/2026,,,Jakarta Utara,
+261231C237,HCI,12/31/2026,,,Jakarta Timur,
+261231C243,HCI,12/31/2026,,,Tangerang,
+261231C244,HCI,12/31/2026,,,Tangerang,
+261231C245,HCI,12/31/2026,,,Jakarta Timur,
+261231C261,HCI,12/31/2026,,,Tangerang,
+261231C263,HCI,12/31/2026,,,Bogor,
+261231C279,HCI,12/31/2026,,,Cilegon,
+261231C281,HCI,12/31/2026,,,Jakarta Timur,
+261231C282,HCI,12/31/2026,,,Jakarta Selatan,
+261231C289,HCI,12/31/2026,,,Jakarta Selatan,
+261231C292,HCI,12/31/2026,,,Jakarta Timur,
+261231C302,HCI,12/31/2026,,,Jakarta Barat,
+261231D171,HCI,12/31/2026,,,Bekasi,
+261231D208,HCI,12/31/2026,,,Jakarta Utara,
+261231D210,HCI,12/31/2026,,,Jakarta Selatan,
+261231D212,HCI,12/31/2026,,,Depok,
+261231D213,HCI,12/31/2026,,,Tangerang,
+261231D215,HCI,12/31/2026,,,Tangerang,
+261231H008,HCI,12/31/2026,,,Bogor,
+261231H009,HCI,12/31/2026,,,Jakarta Utara,
+261231H036,HCI,12/31/2026,,,Bogor,
+261231H037,HCI,12/31/2026,,,Jakarta Utara,
+261231X045,HCI,12/31/2026,,,Serang,
+261231X019,HCI,12/31/2026,,,Tangerang,
+261231O015,HCI,12/31/2026,,,Serang,
+261231O014,HCI,12/31/2026,,,Serang,
+261231O013,HCI,12/31/2026,,,Serang,
+261231O012,HCI,12/31/2026,,,Tangerang,
+261231O011,HCI,12/31/2026,,,Bekasi,
+261231O010,HCI,12/31/2026,,,Serang,
+261231O009,HCI,12/31/2026,,,Tangerang,
+261231O006,HCI,12/31/2026,,,Bekasi,
+261231O001,HCI,12/31/2026,,,Bekasi,
+270101O006,HCI,1/1/2027,,,Bekasi,
+270101O013,HCI,1/1/2027,Solar,20.15,Serang,137020
+270101C182,HCI,1/1/2027,Solar,24.36,Tangerang,165648
+270101C192,HCI,1/1/2027,Solar,25.83,Jakarta Barat,175644
+270101O011,HCI,1/1/2027,Solar,50.9,Bekasi,346120
+270101C055,HCI,1/1/2027,Solar,18.35,Tangerang,124780
+270101C056,HCI,1/1/2027,Solar,13.82,Tangerang,93976
+270101C213,HCI,1/1/2027,Solar,7.86,Tangerang,53448
+270101C168,HCI,1/1/2027,Solar,16.25,Jakarta Barat,110500
+270101C057,HCI,1/1/2027,Solar,12.98,Tangerang,88264
+270101O010,HCI,1/1/2027,Solar,13.93,Tangerang,94724
+270101H007,HCI,1/1/2027,Solar,38.07,Bogor,258876
+270101O008,HCI,1/1/2027,Solar,28.13,Bekasi,191284
+270101C064,HCI,1/1/2027,Pertalite,11.23,Jakarta Timur,112300
+270101C060,HCI,1/1/2027,Solar,12.41,Tangerang,84388
+270101X003,HCI,1/1/2027,Solar,8.35,Tangerang,56780
+270101C144,HCI,1/1/2027,Solar,30.11,Pandeglang,204748
+270101H035,HCI,1/1/2027,Solar,19.01,Jakarta Utara,129268
+270101C049,HCI,1/1/2027,Solar,17.55,Jakarta Selatan,119340
+270101O012,HCI,1/1/2027,Solar,7.78,Serang,52904
+270101C195,HCI,1/1/2027,Solar,13.98,Tangerang,95064
+270101C187,HCI,1/1/2027,Solar,20.67,Cilegon,140563
+270101C062,HCI,1/1/2027,Solar,17.8,Cilegon,121040
+270101C051,HCI,1/1/2027,Solar,13.73,Jakarta Selatan,93364
+270101C147,HCI,1/1/2027,Solar,16.04,Tangerang,109072
+270101C193,HCI,1/1/2027,Solar,15.22,Bogor,103496
+270101C165,HCI,1/1/2027,Solar,22.02,Tangerang,149736
+270101C111,HCI,1/1/2027,Solar,13.46,Jakarta Selatan,91528
+270101C190,HCI,1/1/2027,Solar,22.81,Jakarta Pusat,155108
+270101C185,HCI,1/1/2027,Solar,12.73,Tangerang,86564
+270101C046,HCI,1/1/2027,Solar,19.79,Jakarta Timur,134572
+270101H008,HCI,1/1/2027,Solar,23.64,Jakarta Utara,160752
+270101C183,HCI,1/1/2027,Solar,18.33,Tangerang,124644
+270101C191,HCI,1/1/2027,Dexlite,11.99,Tangerang,163064
+270101C052,HCI,1/1/2027,Solar,12.78,Jakarta Barat,86904
+270101C045,HCI,1/1/2027,Solar,14.95,Bogor,101660
+270101C181,HCI,1/1/2027,Solar,19.61,Tangerang,133348
+270101C059,HCI,1/1/2027,Solar,20.92,Bogor,142256
+270101C058,HCI,1/1/2027,Solar,17.47,Tangerang,118796
+270101C053,HCI,1/1/2027,Solar,15.42,Tangerang,104856
+270101C214,HCI,1/1/2027,Solar,18.66,Jakarta Selatan,126888
+270101C205,HCI,1/1/2027,Solar,14.41,Tangerang,97988
+270101C196,HCI,1/1/2027,Solar,15.63,Bekasi,106284
+270101C145,HCI,1/1/2027,Solar,15.6,Tangerang,106080
+270101O003,HCI,1/1/2027,,,Bekasi,
+270101O015,HCI,1/1/2027,,,Serang,0
+270101C054,HCI,1/1/2027,Solar,29.83,Tangerang,202844
+270101C166,HCI,1/1/2027,Solar,19.07,Jakarta Selatan,129676
+270101C047,HCI,1/1/2027,Solar,24.18,Jakarta Timur,164424
+270101H029,HCI,1/1/2027,Solar,50.98,Bogor,346664
+270101C063,HCI,1/1/2027,Pertalite,10.14,Jakarta Barat,101400
+270101C050,HCI,1/1/2027,Solar,13.02,Jakarta Selatan,88536
+270101C184,HCI,1/1/2027,Solar,17.53,Tangerang,119204
+270101C143,HCI,1/1/2027,Solar,16.39,Serang,111452
+270101C061,HCI,1/1/2027,Solar,25.74,Pandeglang,175032
+270101X038,HCI,1/1/2027,,,Serang,0
+270101C180,HCI,1/1/2027,Solar,20.66,Jakarta Selatan,140488
+270101C189,HCI,1/1/2027,Solar,20.59,Jakarta Timur,140012
+270101C212,HCI,1/1/2027,Solar,13.81,Tangerang,93908
+270101C200,HCI,1/1/2027,Pertalite,7.05,Jakarta Utara,70500
+270101C186,HCI,1/1/2027,Solar,28.14,Bogor,191352
+270101C197,HCI,1/1/2027,Solar,13.78,Tangerang,93704
+270101C048,HCI,1/1/2027,Solar,15.93,Jakarta Selatan,108324
+270101O014,HCI,1/1/2027,Solar,10.71,Serang,72828
+270101C188,HCI,1/1/2027,Solar,19.1,Jakarta Selatan,129880
 ,,,,,#N/A,
 ,,,,,#N/A,
 ,,,,,#N/A,
